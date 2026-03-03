@@ -1,0 +1,13 @@
+<div class="d-flex align-items-center gap-3 mb-3 sort-controls">
+  <button class="btn btn-sm btn-outline-secondary" id="sort-toggle" onclick="toggleSort()">
+    <span id="sort-icon">&#9660;</span> Showing latest first
+  </button>
+  <div class="d-flex align-items-center gap-1">
+    <label for="page-size-select" class="text-muted small mb-0">Entries per page:</label>
+    <select class="form-select form-select-sm" id="page-size-select" style="width: auto;" onchange="changePageSize(this.value)">
+      <option value="10">10</option>
+      <option value="20" selected>20</option>
+      <option value="50">50</option>
+    </select>
+  </div>
+</div>

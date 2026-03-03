@@ -1,0 +1,30 @@
+<div class="card note-card mb-3" data-date="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">
+  <div class="row g-0">
+    {{- if .Params.thumbnail }}
+    <div class="col-4">
+      <img src="{{ .Params.thumbnail | relURL }}" class="img-fluid rounded-start card-thumbnail" alt="{{ .Title }}">
+    </div>
+    <div class="col-8">
+    {{- else }}
+    <div class="col-12">
+    {{- end }}
+      <div class="card-body">
+        <h5 class="card-title mb-0">
+          <a href="{{ .Permalink }}" class="text-decoration-none text-dark">{{ .Title }}</a>
+        </h5>
+        <p class="card-text card-meta mb-1">
+          <small>{{ .Date.Format "January 2, 2006" }}</small>
+          {{- with .Params.tags }}
+          {{- range . }}
+          <span class="badge bg-secondary ms-1">{{ . }}</span>
+          {{- end }}
+          {{- end }}
+        </p>
+        {{- with .Description }}
+        <p class="card-text card-description">{{ . }}</p>
+        {{- end }}
+        <a href="{{ .Permalink }}" class="card-link">Read more &rarr;</a>
+      </div>
+    </div>
+  </div>
+</div>

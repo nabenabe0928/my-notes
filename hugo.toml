@@ -1,0 +1,21 @@
+baseURL = 'https://nabenabe0928.github.io/my-notes/'
+languageCode = 'en-us'
+title = 'My Notes'
+publishDir = 'docs'
+
+[pagination]
+  pagerSize = 20
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.extensions]
+      strikethrough = true
+      table = true
+      taskList = true
+      footnote = true
+    [markup.goldmark.renderer]
+      unsafe = true
+  [markup.highlight]
+    style = 'github'
+    lineNos = false
+    noClasses = false

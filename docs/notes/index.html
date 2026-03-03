@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en-us">
+<head><script src="/my-notes/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=my-notes/livereload" data-no-instant defer></script><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notes | My Notes</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+  integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/github-markdown-css/5.5.1/github-markdown-light.min.css"
+  integrity="sha512-SUhg4QMBMbbSv8HaxSJKG7SBmeoMsETmYMcFk3QiMGOs90fVkCn5lwSiGaAL5OS+YWIpiSIbmb5yQGhTs5Mgg=="
+  crossorigin="anonymous" referrerpolicy="no-referrer">
+
+<link rel="stylesheet" href="http://localhost:1313/my-notes/css/syntax.css">
+
+<link rel="stylesheet" href="http://localhost:1313/my-notes/css/style.css">
+</head>
+<body class="d-flex flex-column" style="min-height: 100vh"><nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-bold" href="http://localhost:1313/my-notes/">My Notes</a>
+  </div>
+</nav>
+<main class="flex-grow-1" style="margin-top: 1.5em;">
+    <div class="container-fluid">
+      <div class="row justify-content-md-center">
+        <div class="col-12 col-md-10 col-lg-7">
+<h1 class="mb-1">Notes</h1>
+<p class="text-muted mb-3">Personal notes and articles.</p><div class="d-flex align-items-center gap-3 mb-3 sort-controls">
+  <button class="btn btn-sm btn-outline-secondary" id="sort-toggle" onclick="toggleSort()">
+    <span id="sort-icon">&#9660;</span> Showing latest first
+  </button>
+  <div class="d-flex align-items-center gap-1">
+    <label for="page-size-select" class="text-muted small mb-0">Entries per page:</label>
+    <select class="form-select form-select-sm" id="page-size-select" style="width: auto;" onchange="changePageSize(this.value)">
+      <option value="10">10</option>
+      <option value="20" selected>20</option>
+      <option value="50">50</option>
+    </select>
+  </div>
+</div>
+
+<div id="notes-list"><div class="card note-card mb-3" data-date="2026-03-02T14:30:00&#43;09:00">
+  <div class="row g-0">
+    <div class="col-12">
+      <div class="card-body">
+        <h5 class="card-title mb-0">
+          <a href="http://localhost:1313/my-notes/notes/markdown-features-demo/" class="text-decoration-none text-dark">Markdown Features Demo</a>
+        </h5>
+        <p class="card-text card-meta mb-1">
+          <small>March 2, 2026</small>
+          <span class="badge bg-secondary ms-1">markdown</span>
+          <span class="badge bg-secondary ms-1">demo</span>
+        </p>
+        <p class="card-text card-description">Demonstrating GitHub-flavored markdown rendering: tables, task lists, code blocks, and more.</p>
+        <a href="http://localhost:1313/my-notes/notes/markdown-features-demo/" class="card-link">Read more &rarr;</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card note-card mb-3" data-date="2026-03-01T10:00:00&#43;09:00">
+  <div class="row g-0">
+    <div class="col-12">
+      <div class="card-body">
+        <h5 class="card-title mb-0">
+          <a href="http://localhost:1313/my-notes/notes/getting-started-with-hugo/" class="text-decoration-none text-dark">Getting Started with Hugo</a>
+        </h5>
+        <p class="card-text card-meta mb-1">
+          <small>March 1, 2026</small>
+          <span class="badge bg-secondary ms-1">hugo</span>
+          <span class="badge bg-secondary ms-1">tutorial</span>
+        </p>
+        <p class="card-text card-description">A quick guide to setting up a Hugo static site for personal notes.</p>
+        <a href="http://localhost:1313/my-notes/notes/getting-started-with-hugo/" class="card-link">Read more &rarr;</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card note-card mb-3" data-date="2026-02-28T09:00:00&#43;09:00">
+  <div class="row g-0">
+    <div class="col-4">
+      <img src="/my-notes/images/thumbnails/ssg-comparison.png" class="img-fluid rounded-start card-thumbnail" alt="Understanding Static Site Generators">
+    </div>
+    <div class="col-8">
+      <div class="card-body">
+        <h5 class="card-title mb-0">
+          <a href="http://localhost:1313/my-notes/notes/note-with-thumbnail/" class="text-decoration-none text-dark">Understanding Static Site Generators</a>
+        </h5>
+        <p class="card-text card-meta mb-1">
+          <small>February 28, 2026</small>
+          <span class="badge bg-secondary ms-1">web</span>
+          <span class="badge bg-secondary ms-1">ssg</span>
+        </p>
+        <p class="card-text card-description">A comparison of popular static site generators and when to use them.</p>
+        <a href="http://localhost:1313/my-notes/notes/note-with-thumbnail/" class="card-link">Read more &rarr;</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<script>
+(function() {
+  let sortAsc = false;
+
+  window.toggleSort = function() {
+    sortAsc = !sortAsc;
+    const list = document.getElementById('notes-list');
+    const cards = Array.from(list.querySelectorAll('.note-card'));
+    cards.sort(function(a, b) {
+      const dateA = new Date(a.dataset.date);
+      const dateB = new Date(b.dataset.date);
+      return sortAsc ? dateA - dateB : dateB - dateA;
+    });
+    cards.forEach(function(card) { list.appendChild(card); });
+    document.getElementById('sort-toggle').innerHTML =
+      (sortAsc ? '&#9650; Showing oldest first' : '&#9660; Showing latest first');
+  };
+
+  window.changePageSize = function(size) {
+    const url = new URL(window.location);
+    url.searchParams.set('pageSize', size);
+    
+    const list = document.getElementById('notes-list');
+    const cards = list.querySelectorAll('.note-card');
+    cards.forEach(function(card, i) {
+      card.style.display = (i < parseInt(size)) ? '' : 'none';
+    });
+  };
+})();
+</script>
+</div>
+      </div>
+    </div>
+  </main><footer class="text-center text-muted py-3 border-top mt-4">
+  <small>&copy; 2026 My Notes</small>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+  integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+  crossorigin="anonymous"></script>
+</body>
+</html>

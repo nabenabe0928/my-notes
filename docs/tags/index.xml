@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tags on My Notes</title>
+    <link>http://localhost:1313/my-notes/tags/</link>
+    <description>Recent content in Tags on My Notes</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 02 Mar 2026 14:30:00 +0900</lastBuildDate>
+    <atom:link href="http://localhost:1313/my-notes/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Demo</title>
+      <link>http://localhost:1313/my-notes/tags/demo/</link>
+      <pubDate>Mon, 02 Mar 2026 14:30:00 +0900</pubDate>
+      <guid>http://localhost:1313/my-notes/tags/demo/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Markdown</title>
+      <link>http://localhost:1313/my-notes/tags/markdown/</link>
+      <pubDate>Mon, 02 Mar 2026 14:30:00 +0900</pubDate>
+      <guid>http://localhost:1313/my-notes/tags/markdown/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Hugo</title>
+      <link>http://localhost:1313/my-notes/tags/hugo/</link>
+      <pubDate>Sun, 01 Mar 2026 10:00:00 +0900</pubDate>
+      <guid>http://localhost:1313/my-notes/tags/hugo/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Tutorial</title>
+      <link>http://localhost:1313/my-notes/tags/tutorial/</link>
+      <pubDate>Sun, 01 Mar 2026 10:00:00 +0900</pubDate>
+      <guid>http://localhost:1313/my-notes/tags/tutorial/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Ssg</title>
+      <link>http://localhost:1313/my-notes/tags/ssg/</link>
+      <pubDate>Sat, 28 Feb 2026 09:00:00 +0900</pubDate>
+      <guid>http://localhost:1313/my-notes/tags/ssg/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Web</title>
+      <link>http://localhost:1313/my-notes/tags/web/</link>
+      <pubDate>Sat, 28 Feb 2026 09:00:00 +0900</pubDate>
+      <guid>http://localhost:1313/my-notes/tags/web/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>

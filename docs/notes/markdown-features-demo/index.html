@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en-us">
+<head><script src="/my-notes/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=my-notes/livereload" data-no-instant defer></script><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Markdown Features Demo | My Notes</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+  integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/github-markdown-css/5.5.1/github-markdown-light.min.css"
+  integrity="sha512-SUhg4QMBMbbSv8HaxSJKG7SBmeoMsETmYMcFk3QiMGOs90fVkCn5lwSiGaAL5OS+YWIpiSIbmb5yQGhTs5Mgg=="
+  crossorigin="anonymous" referrerpolicy="no-referrer">
+
+<link rel="stylesheet" href="http://localhost:1313/my-notes/css/syntax.css">
+
+<link rel="stylesheet" href="http://localhost:1313/my-notes/css/style.css">
+</head>
+<body class="d-flex flex-column" style="min-height: 100vh"><nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-bold" href="http://localhost:1313/my-notes/">My Notes</a>
+  </div>
+</nav>
+<main class="flex-grow-1" style="margin-top: 1.5em;">
+    <div class="container-fluid">
+      <div class="row justify-content-md-center">
+        <div class="col-12 col-md-10 col-lg-7">
+<article>
+  <header class="mb-4">
+    <h1>Markdown Features Demo</h1>
+    <p class="text-muted">
+      March 2, 2026
+      <span class="badge bg-secondary ms-1">markdown</span>
+      <span class="badge bg-secondary ms-1">demo</span>
+    </p>
+  </header>
+  <div class="markdown-body">
+    <h2 id="github-flavored-markdown">GitHub Flavored Markdown</h2>
+<p>This note demonstrates the GFM features supported by this site.</p>
+<h3 id="task-lists">Task Lists</h3>
+<ul>
+<li><input checked="" disabled="" type="checkbox"> Set up Hugo project</li>
+<li><input checked="" disabled="" type="checkbox"> Create templates</li>
+<li><input disabled="" type="checkbox"> Add more notes</li>
+<li><input disabled="" type="checkbox"> Deploy to GitHub Pages</li>
+</ul>
+<h3 id="tables">Tables</h3>
+<table>
+  <thead>
+      <tr>
+          <th>Feature</th>
+          <th>Supported</th>
+          <th>Notes</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>Tables</td>
+          <td>Yes</td>
+          <td>GFM extension</td>
+      </tr>
+      <tr>
+          <td>Task lists</td>
+          <td>Yes</td>
+          <td>Checkbox rendering</td>
+      </tr>
+      <tr>
+          <td>Strikethrough</td>
+          <td>Yes</td>
+          <td><del>like this</del></td>
+      </tr>
+      <tr>
+          <td>Footnotes</td>
+          <td>Yes</td>
+          <td>See below<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup></td>
+      </tr>
+      <tr>
+          <td>Code blocks</td>
+          <td>Yes</td>
+          <td>With syntax highlight</td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="code-with-syntax-highlighting">Code with Syntax Highlighting</h3>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-python" data-lang="python"><span class="line"><span class="cl"><span class="k">def</span> <span class="nf">fibonacci</span><span class="p">(</span><span class="n">n</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">int</span><span class="p">]:</span>
+</span></span><span class="line"><span class="cl">    <span class="s2">&#34;&#34;&#34;Generate Fibonacci sequence up to n terms.&#34;&#34;&#34;</span>
+</span></span><span class="line"><span class="cl">    <span class="k">if</span> <span class="n">n</span> <span class="o">&lt;=</span> <span class="mi">0</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">        <span class="k">return</span> <span class="p">[]</span>
+</span></span><span class="line"><span class="cl">    <span class="n">fib</span> <span class="o">=</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">    <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">n</span><span class="p">):</span>
+</span></span><span class="line"><span class="cl">        <span class="n">fib</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">fib</span><span class="p">[</span><span class="n">i</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span> <span class="o">+</span> <span class="n">fib</span><span class="p">[</span><span class="n">i</span><span class="o">-</span><span class="mi">2</span><span class="p">])</span>
+</span></span><span class="line"><span class="cl">    <span class="k">return</span> <span class="n">fib</span><span class="p">[:</span><span class="n">n</span><span class="p">]</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="nb">print</span><span class="p">(</span><span class="n">fibonacci</span><span class="p">(</span><span class="mi">10</span><span class="p">))</span>
+</span></span></code></pre></div><h3 id="strikethrough">Strikethrough</h3>
+<p>This is <del>deleted text</del> and this is normal text.</p>
+<h3 id="footnotes">Footnotes</h3>
+<p>Here is a sentence with a footnote<sup id="fnref1:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup>.</p>
+<h3 id="blockquotes">Blockquotes</h3>
+<blockquote>
+<p>Markdown is intended to be as easy-to-read and easy-to-write as is feasible.</p>
+<p>— John Gruber</p>
+</blockquote>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>This is the footnote content.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a>&#160;<a href="#fnref1:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+
+  </div>
+  <hr class="mt-5">
+  <a href="http://localhost:1313/my-notes/notes/" class="text-decoration-none">&larr; Back to notes</a>
+</article>
+</div>
+      </div>
+    </div>
+  </main><footer class="text-center text-muted py-3 border-top mt-4">
+  <small>&copy; 2026 My Notes</small>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+  integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+  crossorigin="anonymous"></script>
+</body>
+</html>

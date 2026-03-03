@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Ssg on My Notes</title>
+    <link>http://localhost:1313/my-notes/tags/ssg/</link>
+    <description>Recent content in Ssg on My Notes</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 28 Feb 2026 09:00:00 +0900</lastBuildDate>
+    <atom:link href="http://localhost:1313/my-notes/tags/ssg/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Understanding Static Site Generators</title>
+      <link>http://localhost:1313/my-notes/notes/note-with-thumbnail/</link>
+      <pubDate>Sat, 28 Feb 2026 09:00:00 +0900</pubDate>
+      <guid>http://localhost:1313/my-notes/notes/note-with-thumbnail/</guid>
+      <description>&lt;h2 id=&#34;static-site-generators&#34;&gt;Static Site Generators&lt;/h2&gt;&#xA;&lt;p&gt;Static site generators (SSGs) convert templates and content into plain HTML files that can be served by any web server.&lt;/p&gt;&#xA;&lt;h3 id=&#34;popular-options&#34;&gt;Popular Options&lt;/h3&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&lt;strong&gt;Hugo&lt;/strong&gt; — Written in Go, extremely fast builds&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Jekyll&lt;/strong&gt; — Ruby-based, deeply integrated with GitHub Pages&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Gatsby&lt;/strong&gt; — React-based, rich plugin ecosystem&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Next.js&lt;/strong&gt; — React framework with SSG and SSR support&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;h3 id=&#34;when-to-use-an-ssg&#34;&gt;When to Use an SSG&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Personal blogs and documentation sites&lt;/li&gt;&#xA;&lt;li&gt;Portfolio and project showcase pages&lt;/li&gt;&#xA;&lt;li&gt;Sites where content doesn&amp;rsquo;t change on every request&lt;/li&gt;&#xA;&lt;li&gt;When you want maximum performance and security&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;benefits&#34;&gt;Benefits&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;No server-side processing needed&lt;/li&gt;&#xA;&lt;li&gt;Easy to deploy (any static hosting works)&lt;/li&gt;&#xA;&lt;li&gt;Excellent performance and security&lt;/li&gt;&#xA;&lt;li&gt;Content versioned in Git&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>

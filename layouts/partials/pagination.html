@@ -1,0 +1,43 @@
+{{- $paginator := .Paginate (where .Site.RegularPages "Section" "notes") }}
+{{- if gt $paginator.TotalPages 1 }}
+<nav aria-label="Page navigation" class="mt-4">
+  <ul class="pagination justify-content-center" id="pagination-nav">
+    {{- if $paginator.HasPrev }}
+    <li class="page-item">
+      <a class="page-link" href="{{ $paginator.First.URL }}" aria-label="First">&laquo;</a>
+    </li>
+    <li class="page-item">
+      <a class="page-link" href="{{ $paginator.Prev.URL }}" aria-label="Previous">&lsaquo;</a>
+    </li>
+    {{- else }}
+    <li class="page-item disabled"><span class="page-link">&laquo;</span></li>
+    <li class="page-item disabled"><span class="page-link">&lsaquo;</span></li>
+    {{- end }}
+
+    {{- $currentPage := $paginator.PageNumber }}
+    {{- $totalPages := $paginator.TotalPages }}
+    {{- range $paginator.Pagers }}
+    {{- $pageNum := .PageNumber }}
+    {{- if or (le (math.Abs (sub $pageNum $currentPage)) 2) (eq $pageNum 1) (eq $pageNum $totalPages) }}
+    <li class="page-item{{ if eq $pageNum $currentPage }} active{{ end }}">
+      <a class="page-link" href="{{ .URL }}">{{ $pageNum }}</a>
+    </li>
+    {{- else if or (eq $pageNum 2) (eq $pageNum (sub $totalPages 1)) }}
+    <li class="page-item disabled"><span class="page-link">&hellip;</span></li>
+    {{- end }}
+    {{- end }}
+
+    {{- if $paginator.HasNext }}
+    <li class="page-item">
+      <a class="page-link" href="{{ $paginator.Next.URL }}" aria-label="Next">&rsaquo;</a>
+    </li>
+    <li class="page-item">
+      <a class="page-link" href="{{ $paginator.Last.URL }}" aria-label="Last">&raquo;</a>
+    </li>
+    {{- else }}
+    <li class="page-item disabled"><span class="page-link">&rsaquo;</span></li>
+    <li class="page-item disabled"><span class="page-link">&raquo;</span></li>
+    {{- end }}
+  </ul>
+</nav>
+{{- end }}
